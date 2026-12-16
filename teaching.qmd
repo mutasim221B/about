@@ -1,94 +1,159 @@
 ---
 title: "Teaching"
-format: 
+format:
   html:
     embed-resources: true
     toc: true
+    toc-depth: 3
+    toc-title: "On this page"
+    number-sections: false
 ---
 
-## Overview 
 
-I received formal pedagogical training at Michigan Technological University through courses such as MA 5901: Teaching College Mathematics and MA 5904: Teaching Online Courses, which provided a strong foundation in evidence-based teaching methods, course design, and digital instructional tools. I have also participated in several teaching conferences and workshops that deepened my understanding of inclusive pedagogy, equitable assessment practices (including alternative grading and transparent assignment design), and accessible course design. I continue to refine my practice through active-learning strategies, flipped-classroom approaches, support for diverse learners, and the thoughtful use of learning analytics to improve engagement and outcomes. These experiences directly shape my day-to-day teaching and inform the way I mentor Preceptors/GTAs, guide seniors preparing their capstone presentations, and contribute to departmental initiatives.
+## Overview
+
+My teaching centers on helping students develop the statistical reasoning, computational skills, and confidence to address meaningful questions through data. Across my courses in statistics and machine learning, I connect theory with real-world applications through interactive instruction, collaborative problem-solving, and computational exploration in R. I encourage students to question assumptions, articulate their reasoning, and critically evaluate their conclusions.
+
+I strive to create an inclusive and intellectually engaging classroom where students feel comfortable asking questions, exploring ideas, and learning from mistakes. My teaching incorporates active learning, flipped-classroom approaches, and alternative grading practices. I draw on student feedback and learning analytics to refine my instruction and support students with diverse academic backgrounds. These practices also inform my mentorship of graduate teaching assistants and my contributions to curriculum development.
 
 
-## Teaching Experience
+## Current Appointment
 
-#### **Full-time Lecturer**
-*Department of Mathematics, Applied Mathematics, and Statistics, Case Western Reserve University*  
+### Case Western Reserve University
+
+**Full-time Lecturer**  
+*Department of Mathematics, Applied Mathematics, and Statistics*  
 _Fall 2026–Present_
 
-- Teaching **STAT 312: Basic Statistics for Engineering and Science**, with an emphasis on statistical reasoning, data analysis, and applications relevant to engineering and scientific disciplines.
-- Developing and maintaining comprehensive course materials and an interactive course website using **Quarto**, **GitHub**, and **R** to provide students with organized, reproducible, and accessible learning resources.
-- Designing lectures, in-class activities, assignments, supplemental practice materials, and computational exercises to connect statistical concepts with real-world applications.
-- Planning to Contribute to student mentoring, including **Capstone Projects**, curriculum development, and the training and mentoring of teaching assistants (TAs).
+- Teach **STAT 312: Basic Statistics for Engineering and Science** across multiple sections, emphasizing statistical reasoning, computational analysis, and applications in engineering and the sciences.
+- Develop and maintain reproducible course materials and an interactive course website using R, Quarto, and GitHub.
+- Design computational exercises, collaborative classroom activities, and supplementary learning resources that connect statistical theory with practical applications.
+- Incorporate formative assessments and student feedback to refine instructional strategies and address student learning needs.
+
+#### Teaching Assistant Mentoring
+
+I contribute to the preparation and mentoring of graduate teaching assistants through instructional guidance, grading guidelines, and assessment practices that promote consistency, fairness, and constructive feedback across course sections. For more details, see the [mentoring] section of my website.
 
 
-#### **Visiting Assistant Professor**  
-*Department of Mathematics, Statistics, and Computer Science, Macalester College*  
-_Fall 2025-Summer 2026_
+#### Courses
 
-- Teaching courses at both the foundational and higher levels of the undergraduate statistics and data science curriculum.  
-- Designing and continually updating the course website using **Quarto**, integrated with **GitHub** for version control and **R** for reproducible workflows, ensuring students have seamless access to current materials and activities.  
-- Enhancing course curriculum in collaboration with other instructors to align learning outcomes with program objectives and integrating statistical software to strengthen students’ analytic fluency.  
-- Mentoring undergraduate researchers from project conception through analysis and conference-style presentations; preparing students to present their work at research symposia.
+| Course | Semester | Sections | Syllabus | Materials |
+|:---|:---|:---:|:---:|:---:|
+| **STAT 312**: Basic Statistics for Engineering and Science | Fall 2026 | 3 | [Syllabus](https://mutasim221b.github.io/CWRU-STAT-312-Fall-26/syllabus.html) | [Course Website](https://mutasim221b.github.io/CWRU-STAT-312-Fall-26/) |
 
+::: {.callout-note collapse="true" appearance="minimal"}
+## Course Topics
 
-#### **Graduate Teaching Instructor**  
-*Department of Mathematical Sciences, Michigan Technological University*  
-_Spring 2020–Spring 2025_  
-**Course:** Engineering Statistics (taught across in-person, hybrid, synchronous online, and asynchronous online formats)
-
-- Instructed **MA 3710: Engineering Statistics** across multiple modalities: in-person, hybrid, synchronous online, and asynchronous online.  
-- Maintained average student evaluation scores of **4.21 +/ 5.00** in **14 of 15 semesters** (~ **93%** of courses). Notably, **4.21** matches the overall average student evaluation score of MTU faculty over the past seven years.  
-- Designed and continually updated course materials, incorporating semester-long projects using statistical software to develop both theoretical insight and hands-on analytic skills.  
-- Produced a full suite of instructional assets—short lecture videos, annotated slide decks, and concise handouts- to support flexible, asynchronous learning
-- Designed, administered, and graded every homework set, quiz, project, and examination, ensuring alignment with departmental rubrics
-- Supervised undergraduates transforming class project ideas into posters for the annual Undergraduate Research & Scholarship Symposium and advised former students on research-methodology questions for the Graduate Research Colloquium, helping them integrate statistical reasoning into honors theses.  
-
-
-#### **Graduate Teaching Instructor**  
-*Department of Applied Statistics and Research Methods, University of Northern Colorado*  
-_Fall 2018–Summer 2019_  
-**Course:** Introduction to Statistics (face-to-face general-education course)
-
-- Collaborated with instructors of record to redesign syllabi, examples, and assignments during a department-wide textbook transition.  
-- Administered and graded homework, quizzes, projects, and examinations; maintained detailed analytics to track student progress
-- Mentored undergraduates preparing posters for the Research Evening and McNair Scholars Program, guiding study design and data analysis.
-
-
-#### **Graduate Teaching Assistant**  
-*Dr. Kui Zhang, Department of Mathematical Sciences, Michigan Technological University*  
-_Fall 2022–Spring 2023_  
-**Courses:** Design & Analysis of Experiments, Applied Generalized Linear Models
-
-- Supported instruction in advanced undergraduate and graduate statistics courses
-- Held office hours and provided comprehensive assistance—from theoretical proof explanations to hands-on statistical-software implementation
-- Graded all homework and quizzes, supplying detailed, formative feedback to enhance student mastery
-
-
-
-*Beth Reed, Department of Mathematical Sciences, Michigan Technological University*  
-_Fall 2019_  
-**Courses:** Statistical Methods
-
-- Co-instructed selected lectures in Statistical Methods (a university-core course) and provided ongoing classroom support
-- Conducted office hours, guiding students from theoretical concepts to practical applications relevant to their research
-- Held office hours, providing supports from theoretical to application to the students so that they can see relevancy of statistical methods in their area of research
-- Graded homework, quizzes, and exams, furnishing individualized feedback to promote deeper understanding   
-
-
-
-::: {.column-page}
-## Courses
-
-| Course | Institution | Sections Taught | Semesters Taught | Topics and Duties | Syllabus | Materials |
-|:--|:--:|:--:|:--:|:--|:--|:--|
-| **Introduction to Statistical Modeling** | Macalester College | 2 | Sp26 (x2), Fa25 (x2) | Students learn exploratory data analysis and visualization; Simple and multiple linear regression with comprehensive model building--addressing confounding, interaction effects, variable selection, diagnostics, and transformations; Simple and multiple logistic regression with interpretation of odds ratios and evaluation of classification performance; Core inference for modeling (confidence intervals, hypothesis testing, F-tests); Semester-long research projects |[Spring26 Syllabus](https://mutasim221b.github.io/Mac-STAT-155-Sp-26/syllabus.html),  [Fall25 Syllabus](https://mutasim221b.github.io/Mac-STAT-155-Fall-25/syllabus.html) | [Course Website-Sp26](https://mutasim221b.github.io/Mac-STAT-155-Sp-26/), [Course Website-Fall25](https://mutasim221b.github.io/Mac-STAT-155-Fall-25) |
-| **Statistical Machine Learning** | Macalester College | 1 | Sp26 | Topics include model-evaluation strategies (overfitting diagnostics, cross-validation); regression model-selection techniques (LASSO and non-parametric alternatives); flexible models (K-NN with bias–variance considerations, LOESS, GAM); classification methods (logistic regression, K-NN, decision trees) and their performance metrics; ensemble learning (bagging, random forests); unsupervised learning (hierarchical and k-means clustering); and dimensionality-reduction tools such as principal component analysis (PCA) and principal component regression; Semester-long research projects | [Spring26 Syllabus](https://mutasim221b.github.io/Mac-STAT-253-Sp-26/syllabus.html) | [Course Website-Sp26](https://mutasim221b.github.io/Mac-STAT-253-Sp-26/) |
-| **Engineering Statistics (GTI)** | MTU | 15 | Fa20,21,23,24, Sp20–25, Su20–24 | Independently instructed this foundational course, covering: exploratory data analysis and visualization; Probability theory and Bayes' theorem; Discrete and continuous distributions; Central Limit Theorem; Statistical inference including confidence intervals and hypothesis testing for means, proportions, and variances (t-tests, F-tests, Chi-square tests); Statistical process control and control charts; Linear regression modeling (simple, multiple, diagnostics, ANOVA); Principles of experimental design | [Sp25 Syllabus](courses/sp25.pdf) | [Live-Notes](courses/in-person-notes.pdf), [Handouts](courses/handouts.pdf), [Class-Notes](courses/class-notes.pdf), [Practice Problem](courses/PP-online.pdf) |
-| **Applied Generalized Linear Models (GTA)** | MTU | 1 | Sp23 | Assisted as TA: held office hours, moderated online discussions panel, graded assignments, and provided consultation on course topics and projects in Statistical modeling foundations; Linear regression and model diagnostics; Maximum likelihood estimation; Generalized linear models (GLMs) including structure, estimation, inference, and diagnostics; Models for proportions (binomial GLMs), counts (Poisson and negative binomial GLMs), and positive continuous data (gamma and inverse Gaussian GLMs); Tweedie models; Nominal and ordinal logistic regression |  | [Class-Notes](courses/ma5771-combine.pdf) |
-| **Design & Analysis of Experiment (GTA)** | MTU | 1 | Fa22 | Assisted as TA: held office hours, moderated online discussions panel, graded assignments, and provided consultation on course projects and topics in Principles of experimental design; ANOVA for one-way, factorial, and randomized complete block designs; post-hoc analysis, including contrasts and multiple comparison procedures; model diagnostics, assumption checking, and data transformations; and ANCOVA, including power and sample size determination | | [Class-Notes](courses/design.pdf) |
-| **Statistical Methods (GTA)** | MTU | 1 | Fa19 | Assisted as TA: co-taught coursework; held office hours, graded assignments and provided consultation on course topics in descriptive statistics and data visualization; fundamental probability theory; discrete and continuous distributions, including the binomial and normal; confidence-interval construction and hypothesis testing for one- and two-sample means; simple linear regression modeling and prediction; and one- and two-way ANOVA | | [Handouts](courses/stat-method-notes.pdf) |
-| **Introduction to Statistical Analysis (GTI)** | UNCo | 3 | Fa18, Sp19, Su19 | Instructed core statistical concepts including data organization (frequency distributions, histograms), measures of central tendency and variability, probability distributions, estimation, hypothesis testing, regression, and ANOVA. Actively contributed to ongoing course development, collaborated with fellow instructors to enhance course textbook and materials | | |
+Descriptive statistics, probability, discrete and continuous random variables, joint distributions, point estimation, confidence intervals, hypothesis testing, two-sample inference, simple and multiple linear regression, and analysis of variance (ANOVA).
 :::
+
+
+
+## Previous Appointments
+
+### Macalester College
+
+**Visiting Assistant Professor**  
+*Department of Mathematics, Statistics, and Computer Science*  
+_Fall 2025–Summer 2026_
+
+- Taught introductory and advanced undergraduate courses in statistical modeling and statistical machine learning.
+- Implemented flipped-classroom instruction, collaborative learning, and alternative assessment strategies to promote active engagement and independent learning.
+- Developed reproducible course websites and computational learning materials using R, Quarto, and GitHub.
+- Designed semester-long research projects that guided students through research question development, statistical modeling, model evaluation, and communication of findings.
+- Mentored undergraduate students on capstone projects and research presentations and contributed to the training and development of undergraduate preceptors.
+
+
+
+#### Courses
+
+| Course | Sections Taught | Semesters Taught | Syllabus | Materials |
+|:---|:---:|:---:|:---:|:---:|
+| **STAT 155: Introduction to Statistical Modeling** | 4 | Spring 2026 (×2), Fall 2025 (×2) | [Spring 2026](https://mutasim221b.github.io/Mac-STAT-155-Sp-26/syllabus.html), [Fall 2025](https://mutasim221b.github.io/Mac-STAT-155-Fall-25/syllabus.html) | [Spring 2026](https://mutasim221b.github.io/Mac-STAT-155-Sp-26/), [Fall 2025](https://mutasim221b.github.io/Mac-STAT-155-Fall-25/) |
+| **STAT 253: Statistical Machine Learning** | 1 | Spring 2026 | [Spring 2026](https://mutasim221b.github.io/Mac-STAT-253-Sp-26/syllabus.html) | [Spring 2026](https://mutasim221b.github.io/Mac-STAT-253-Sp-26/) |
+
+::: {.callout-note collapse="true" appearance="minimal"}
+## STAT 253: Statistical Machine Learning
+
+Statistical learning and predictive modeling, cross-validation, bias–variance tradeoff, regularization and variable selection, nonparametric regression, k-nearest neighbors, generalized additive models, classification and regression trees, ensemble learning, random forests, clustering, principal component analysis, and principal component regression. The course incorporated a semester-long research project.
+:::
+
+::: {.callout-note collapse="true" appearance="minimal"}
+## STAT 155: Introduction to Statistical Modeling
+
+Exploratory data analysis and visualization, simple and multiple linear regression, logistic regression, statistical inference, confounding, interaction effects, variable selection, model diagnostics, transformations, and classification performance. Students completed a semester-long applied research project.
+:::
+
+
+### Michigan Technological University
+
+**Graduate Teaching Instructor**  
+*Department of Mathematical Sciences*  
+_Spring 2020–Spring 2025_
+
+- Instructed 15 sections of **MA 3710: Engineering Statistics** across in-person, hybrid, synchronous online, and asynchronous online formats.
+- Developed semester-long applied projects, instructional videos, annotated lecture notes, and computational exercises to support student learning across instructional formats.
+- Mentored undergraduate students in statistical research, honors thesis preparation, and presentations at university research symposia.
+- Received university-level teaching recognition awards from the Provost's Office in Spring 2020 and Fall 2020.
+
+[Teaching Evaluations & Recognition](awards.qmd)
+
+
+
+#### Courses
+
+| Course | Institution | Sections Taught | Semesters Taught | Syllabus |
+|:--|:--:|:--:|:--:|:--|
+| **Engineering Statistics (GTI)** | MTU | 15 | Fa20, 21, 23, 24; Sp20–25; Su20–24 | [Sp25 Syllabus](courses/sp25.pdf) |
+
+
+::: {.callout-note collapse="true" appearance="minimal"}
+## MA 3710: Engineering Statistics
+
+Exploratory data analysis, probability theory, Bayes' theorem, discrete and continuous probability distributions, the central limit theorem, statistical inference, regression modeling, analysis of variance, statistical process control, and principles of experimental design.
+:::
+
+
+### University of Northern Colorado
+
+**Graduate Teaching Instructor**  
+*Department of Applied Statistics and Research Methods*  
+_Fall 2018–Summer 2019_
+
+- Taught three sections of introductory statistics within the undergraduate general education curriculum.
+- Collaborated with faculty on course redesign and instructional material development during a departmental textbook transition.
+- Mentored undergraduate students in study design, data analysis, and research presentations for Research Evening and the McNair Scholars Program.
+
+#### Courses
+
+**Introduction to Statistical Analysis**  
+Fall 2018, Spring 2019, Summer 2019 | 3 sections
+
+::: {.callout-note collapse="true" appearance="minimal"}
+## Course Topics
+
+Descriptive statistics, data visualization, probability distributions, estimation, hypothesis testing, regression, and analysis of variance.
+:::
+
+
+
+## Additional Teaching Experience
+
+### Michigan Technological University
+
+**Graduate Teaching Assistant**  
+*Department of Mathematical Sciences*  
+_Fall 2019, Fall 2022–Spring 2023_
+
+Supported undergraduate and graduate instruction through student consultations, computational guidance, classroom instruction, and assessment.
+
+| Course | Semester 
+|:---|:---|:---|
+| Applied Generalized Linear Models | Spring 2023 
+| Design and Analysis of Experiments | Fall 2022 
+| Statistical Methods | Fall 2019 
+
+
+
+
 
