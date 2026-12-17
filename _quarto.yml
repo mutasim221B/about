@@ -6,6 +6,8 @@ project:
 
 website:
   title: "Md Mutasim Billah, PhD"
+  site-url: "https://mutasim221b.github.io/about/"
+  repo-url: "https://github.com/mutasim221b/about"
   search: false
   navbar:
     right:
@@ -13,8 +15,10 @@ website:
         href: index.qmd
       - text: Teaching
         href: teaching.qmd
-      - text: Research & Mentoring
+      - text: Research
         href: research.qmd
+      - text: Mentoring
+        href: mentoring.qmd
       - text: Service & Leadership
         href: professional.qmd
       - text: Achievement and Awards

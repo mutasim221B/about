@@ -1,0 +1,46 @@
+---
+title: "Mentoring"
+format: 
+  html:
+    embed-resources: true
+    toc: true
+---
+
+
+## Mentoring Overview
+
+My mentoring extends across undergraduate research and graduate instructor development. I aim to foster intellectual independence, critical thinking, effective communication, and professional confidence, helping students develop the skills necessary to succeed in their academic and professional pursuits.
+
+
+## Graduate Teaching Assistant Mentoring
+
+### Case Western Reserve University
+
+I mentor graduate teaching assistants (GTAs) in preparation for their transition to independent teaching roles as graduate teaching instructors (GTIs). Through classroom observation, supervised teaching, and individualized feedback, I guide them in instructional delivery, classroom management, assessment design, grading practices, examination administration, and effective course management.
+
+#### Mentees
+
+- **Kangqi Li**  
+  *STAT 312: Basic Statistics for Engineering and Science*  
+  Spring 2027
+
+- **Yiming Chen**  
+  *STAT 312: Basic Statistics for Engineering and Science*  
+  Spring 2027
+
+
+## Undergraduate Research & Capstone Mentoring
+
+### Macalester College
+
+As a capstone presentation coach, I guided undergraduate students in refining their research focus, synthesizing key findings, designing effective presentation slides, and communicating statistical results to a broader audience. My mentorship emphasized clarity, organization, and confident delivery in preparation for their final capstone presentations.
+
+#### Capstone Projects
+
+- **Max Clifford and Ryan Mickelborough**  
+  *Investigating Energy Grid Balancing Authorities and Renewable Energy Usage Using a Time Series Analysis Approach*  
+  Fall 2025–Spring 2026
+
+- **Noah Shannon and Austin Mills**  
+  *What Drives Winning in College Basketball? A Mixed-Effects Model Approach*  
+  Fall 2025–Spring 2026
